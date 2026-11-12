@@ -26,7 +26,9 @@
  - Snyder, Scott, et al. *Absolute Batman. Vol. 3, Devil’s Workshop.* DC Comics, 2026.  
  - Snyder, Scott, et al. *The Batman Who Laughs.* , Illustrated by Sal Cipriano, DC Comics, 2021.  
  - Hickman, Jonathan, et al. *Pax Romana.* Image Comics, 2013.  
-  
+ - Tolkien, J. R. R. *The Return of the King : The Lord of the Rings Part 3.* Second edition, Grafton, 1966.  
+ - Cipolla, Carlo M. *Basic Laws of Human Stupidity.* Knopf Doubleday Publishing Group, 2021.  
+
   
 
   
