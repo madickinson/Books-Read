@@ -28,6 +28,8 @@
  - Hickman, Jonathan, et al. *Pax Romana.* Image Comics, 2013.  
  - Tolkien, J. R. R. *The Return of the King : The Lord of the Rings Part 3.* Second edition, Grafton, 1966.  
  - Cipolla, Carlo M. *Basic Laws of Human Stupidity.* Knopf Doubleday Publishing Group, 2021.  
+ - *Dickens, Charles. A Christmas Carol and Other Stories.* [ed.] Robert Douglas-Fairhurst. s.l. : Oxford University Press, 2018. p. 496. 9780198822394.  
+    
 
   
 
